@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpath AR · tester download</title>
+<meta name="description" content="Sunpath AR: see the real Singapore sun move through an HDB flat before you choose it. Tester download for the M4 peer test.">
+<link rel="icon" href="assets/icon.png">
+<style>
+  :root { --navy:#17222B; --sun:#FAC45A; --terra:#DB6B42; --cream:#FAF7F0; --ink:#1f2a33; --muted:#5d6872; --line:#e6e0d4; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color:var(--ink); background:var(--cream); line-height:1.5; }
+  header { background:var(--navy); color:var(--cream); padding:28px 20px 34px; text-align:center; }
+  header img { width:88px; height:88px; border-radius:22px; display:block; margin:0 auto 12px; }
+  header h1 { margin:0; font-size:30px; letter-spacing:.14em; }
+  header p { margin:6px 0 0; color:#c9d2d9; font-size:15px; }
+  main { max-width:640px; margin:0 auto; padding:0 18px 48px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:16px; padding:20px; margin-top:18px; }
+  .hero { margin-top:-20px; text-align:center; }
+  .btn { display:block; text-align:center; text-decoration:none; font-weight:700; font-size:18px; border-radius:12px; padding:16px; margin-top:12px; }
+  .btn.main { background:var(--terra); color:#fff; }
+  .btn.alt { background:var(--cream); color:var(--navy); border:1.5px solid var(--navy); font-size:16px; padding:12px; }
+  .meta { color:var(--muted); font-size:13px; margin-top:8px; }
+  h2 { font-size:19px; margin:0 0 10px; color:var(--navy); }
+  ol, ul { padding-left:22px; margin:8px 0 0; }
+  li { margin:6px 0; }
+  .step { display:inline-block; background:var(--sun); color:var(--navy); font-weight:800; border-radius:999px; width:26px; height:26px; text-align:center; line-height:26px; margin-right:8px; font-size:14px; }
+  .note { background:#fff6e2; border-left:4px solid var(--sun); padding:10px 12px; border-radius:8px; font-size:14px; margin-top:10px; }
+  .warn { background:#fdeee8; border-left:4px solid var(--terra); }
+  img.preview { width:100%; border-radius:10px; border:1px solid var(--line); margin-top:8px; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding:10px 18px 30px; }
+  code { background:#f1ece2; padding:1px 5px; border-radius:4px; font-size:13px; }
+</style>
+</head>
+<body>
+<header>
+  <img src="assets/icon.png" alt="Sunpath icon">
+  <h1>SUNPATH</h1>
+  <p>See the sun before you choose your home</p>
+</header>
+<main>
+
+  <section class="card hero">
+    <p style="margin:0">An AR app for HDB flat buyers. A 1:50 flat rises off a printed floor plan and the <b>real Singapore sun</b> moves through it, so you can see which rooms get morning light and which bake in the afternoon.</p>
+    <a class="btn main" href="https://github.com/prempchandran/sunpath-ar/releases/latest/download/Sunpath.apk">Download Sunpath for Android</a>
+    <div class="meta">Version 0.6 · 89 MB · Android 10 or newer · use Wi-Fi</div>
+    <div class="note warn" style="text-align:left"><b>Your phone has to be approved first.</b> This is a test build, so only phones Prem has added can install it. If you haven't done step 1 below, the install will be blocked.</div>
+  </section>
+
+  <section class="card">
+    <h2><span class="step">1</span>Get your phone approved (once)</h2>
+    <ol>
+      <li>Ask Prem for your <b>personal device link</b>. Each link works for one phone only and expires after 7 days.</li>
+      <li>Open it <b>on the phone you'll test with</b> and follow the steps. You'll get an <b>authorization code</b>.</li>
+      <li>Send the code back to Prem. He'll tell you when your phone is approved.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="step">2</span>Install</h2>
+    <ol>
+      <li>If you installed an earlier Sunpath, <b>uninstall it first</b>.</li>
+      <li>On this page, on your phone, tap <b>Download Sunpath for Android</b>.</li>
+      <li>Open the downloaded <code>Sunpath.apk</code>. If Android asks, allow your browser to <b>install unknown apps</b>, then tap <b>Install</b>.</li>
+      <li>Allow <b>camera</b> access when Sunpath starts. Location is optional; it's only used for <i>Near me</i>.</li>
+    </ol>
+  </section>
+
+  <section class="card">
+    <h2><span class="step">3</span>Get the marker card</h2>
+    <p style="margin:0">Sunpath stands the flat on this floor-plan card. Print it on A4 landscape at <b>100% (actual size)</b>, or open it full-screen on a laptop or tablet.</p>
+    <img class="preview" src="assets/card_preview.jpg" alt="Sunpath plan card: a typical 4-room HDB BTO floor plan">
+    <a class="btn alt" href="assets/Sunpath_PlanCard_4room_A4.pdf">Card as A4 PDF (for printing)</a>
+    <a class="btn alt" href="assets/Sunpath_PlanCard_4room.jpg">Card as image (for a screen)</a>
+  </section>
+
+  <section class="card">
+    <h2><span class="step">4</span>Try it (about 10 minutes)</h2>
+    <ol>
+      <li>Point the camera at the card and watch the flat rise. Follow the short tour.</li>
+      <li>Drag the <b>time</b> and <b>date</b> sliders and watch the sun patches move. Tap a room to see its sun hours.</li>
+      <li>Try <b>Turn</b> or <b>Compass</b>, then <b>3D view</b> and <b>Step inside</b>.</li>
+      <li>Open <b>Life</b>, <b>Decoder</b> and <b>Window</b>.</li>
+      <li><b>New in 0.6:</b> tap <b>My block</b>, type a postal code (or <i>Near me</i>), then tap the side of the block your living room faces.</li>
+      <li><b>New in 0.6:</b> in My block, tap <b>Trace my plan</b>. Photograph any floor plan, box the rooms, tap the windows, and see your own flat.</li>
+      <li>Tap <b>Finish</b> to see your summary.</li>
+    </ol>
+    <div class="note">Hold any button for half a second to see what it does.</div>
+  </section>
+
+  <section class="card">
+    <h2>Tell Prem</h2>
+    <ul>
+      <li>Did the flat appear and stay on the card?</li>
+      <li>Which feature was most useful for choosing a flat?</li>
+      <li>Where did you get stuck or confused?</li>
+      <li>Did <b>My block</b> find your block and look right?</li>
+      <li>How did <b>Trace my plan</b> go on your phone?</li>
+    </ul>
+    <p class="meta">Phone model and Android version help too.</p>
+  </section>
+
+  <section class="card">
+    <h2>Good to know</h2>
+    <ul>
+      <li>The sun position is calculated on the phone and assumes clear skies.</li>
+      <li>The demo flat is a <i>typical</i> 4-room BTO layout, for illustration.</li>
+      <li>My block uses HDB open data (data.gov.sg, Singapore Open Data Licence) and NUS Urban Analytics Lab building heights. It works offline.</li>
+      <li>Sunpath doesn't collect or upload anything. Your block and traced plan stay on your phone.</li>
+    </ul>
+  </section>
+
+</main>
+<footer>Sunpath · created by PREM CHANDRAN · SCTP Immersive Experience Design (MAGES × SUTD) 2026 · Module 4 AR</footer>
+</body>
+</html>
